@@ -1,0 +1,49 @@
+.todo-jsx{
+    width: 500px;
+}
+
+.todo-create{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center; 
+    width: 100%;
+}
+
+.todo-input{
+    width: 100%;
+    padding: 10px 0;
+    border: none;
+    border-bottom: 2px solid cadetblue;
+    outline: none;
+    font-family: cursive;
+    font-size: 15px;
+}
+
+.todo-create-button{
+    margin-top: 15px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: cadetblue;
+    cursor: pointer;
+    font-weight: 700;
+    font-family: cursive;
+    font-size: 14px;
+}
+.main{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 20px;
+    border: 2px solid cadetblue;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+.todo-icons{
+    font-size: 22px;
+    margin-right: 7px;
+    cursor: pointer;
+}
